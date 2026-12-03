@@ -13,7 +13,8 @@ Pre-production; no working mod claimed.
 - [Design](docs/DESIGN.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Research](docs/RESEARCH.md)
+- [G1 test plan](docs/G1-TEST-PLAN.md)
 - [Discovery catalogue](data/discoveries.csv)
 - [Agent instructions](AGENTS.md)
 
-Unaffiliated with Hello Games. No proprietary asset redistribution. License pending owner decision.
+Unaffiliated with Hello Games. No proprietary asset redistribution. Licensed under GPLv3 (see LICENSE). Non-commercial fan project.
