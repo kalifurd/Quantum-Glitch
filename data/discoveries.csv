@@ -1,0 +1,5 @@
+id,category,galaxy,glyphs,system,planet,discoverer,source_url,game_build,offline_verified,safety_status,notes
+QG-001,planet_collision,,,,,,,,false,untested,Owner multi-planet collision candidate
+QG-002,robotic_fauna,,,,,,,,false,untested,
+QG-003,anomalous_fauna,,,,,,,,false,untested,
+QG-004,deep_space_encounter,,,,,,,,false,untested,
