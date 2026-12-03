@@ -1,0 +1,15 @@
+*.hg
+*.pak
+*.mbin
+*.MBIN
+*.exml
+*.mxml
+*.zip
+.env
+__pycache__/
+/extracted/
+/game_files/
+/saves/
+/backups/
+/build/
+/dist/
